@@ -1,0 +1,7 @@
+langchain<1.0
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+python-dotenv
+streamlit
